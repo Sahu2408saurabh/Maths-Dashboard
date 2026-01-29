@@ -1,0 +1,233 @@
+
+
+.card11 {
+  width: 1235px;
+  height: 100px;
+}
+
+.card22 {
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 20px;
+  padding: 0 8px;
+}
+
+.card33 {
+  width: 100%;
+  max-width: 1235px;
+  margin-top: 20px;
+  padding: 0 8px;
+}
+
+
+@media (max-width: 360px) {
+  .card22 {
+    gap: 12px;
+    padding: 0 4px;
+  }
+
+  .card22 > div {
+    padding: 12px;
+  }
+
+  .card22 p {
+    font-size: 12px;
+  }
+
+  .card33 {
+    gap: 14px;
+    padding: 0 4px;
+  }
+}
+
+
+.attendance {
+  box-shadow: 0 4px 8px #ef3333;
+}
+
+.focus {
+  box-shadow: 0 4px 8px #3b82f6;
+}
+
+.improvement {
+  box-shadow: 0 4px 8px #8b5cf6;
+}
+
+.participation {
+  box-shadow: 0 4px 8px #f59e0b;
+}
+
+
+.greet-text h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0;
+}
+
+.greet-text p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.greet-text span {
+  color: #6366f1;
+  font-weight: 500;
+}
+
+.greet-right {
+  text-align: right;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.label {
+  font-size: 13px;
+  color: #475569;
+}
+
+.status {
+  color: #f97316;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.dot {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background: #fb923c;
+}
+
+.updated {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+
+
+.greeting-bar {
+  transition: all 0.25s ease;
+}
+
+.greeting-bar:hover {
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+@media (min-width: 1235px) {
+  .greeting-bar {
+    max-width: 1235px;
+  }
+}
+
+@media (max-width: 640px) {
+  .greeting-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 14px;
+  }
+
+  .avatar {
+    height: 36px;
+    width: 36px;
+    font-size: 14px;
+  }
+
+  .greet-text h2 {
+    font-size: 16px;
+  }
+
+  .greet-text p {
+    font-size: 11px;
+  }
+
+  .greet-right {
+    width: 100%;
+    text-align: left;
+  }
+
+  .status-row {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .updated {
+    font-size: 10px;
+  }
+}
+
+
+@media (max-width: 360px) {
+  .greeting-bar {
+    padding: 10px 12px;
+  }
+
+  .greet-left {
+    gap: 8px;
+  }
+
+  .avatar {
+    height: 32px;
+    width: 32px;
+    font-size: 12px;
+  }
+
+  .date {
+    display: block;
+  }
+
+  .status-row {
+    font-size: 10px;
+  }
+
+  .updated {
+    font-size: 9px;
+  }
+}
+
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .greet-text h2 {
+    font-size: 18px;
+  }
+
+  .status {
+    font-size: 13px;
+  }
+
+  .greeting-bar {
+    padding: 14px 18px;
+  }
+
+  .status-row {
+    gap: 6px;
+  }
+}
+
+
+
+.past-performance {
+  width: 100%;
+  max-width: 1235px;
+}
+
+@media (max-width: 360px) {
+  .past-performance {
+    padding: 12px;
+  }
+
+  .past-performance h3 {
+    font-size: 14px;
+  }
+
+  .past-performance p {
+    font-size: 11px;
+  }
+}
